@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Siswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Portofolio Siswa</h1>
+    <nav>
+      <ul>
+        <li><a href="portopolio_siswa.html">Home</a></li>
+        <li><a href="skill.html">Skill</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="profile">
+    <img src="mfeb.jpg" alt="Foto Profil">
+    <h2>Febi Khoerunnisa</h2><br />
+    <p><h1>SELAMAT DATANG DI GALLERY SAYA!!</h1></p>
+  </section>
+
+<section class="gallery">
+    <img id="proyek" src="proyek1.png" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek2.png" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek3.png" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek4.png" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek5.jpg" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek6.jpg" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek7.jpg" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <img id="proyek" src="proyek8.jpg" style="width:300px; cursor: pointer;" onclick="tampilkanGambar(this.src)">
+    <div id="proyekku" class="proyek">
+    <span class="close" onclick="document.getElementById('proyekku').style.display='none'">close</span>
+    <img class="proyek-content" id="fullimg">
+  </div>
+  </section>
+
+  <script>
+    function tampilkanGambar(src) {
+      var proyekku = document.getElementById('proyekku');
+      var fullimg = document.getElementById('fullimg');
+      proyekku.style.display = 'block';
+      fullimg.src = src;
+      fullimg.style.width = '90%';
+    }
+  </script>
+
+<p>Silahkan kamu berikan komentar tentang web yang telah saya buat</p>
+<form>
+  <label for="komentar">komentar:</label>
+  <input type="komentar" id="komentar" name="komentar" required>
+</form>
+<script>
+  function komentar() {
+    alert("terimakasih sudah berkunjung!");
+  }
+</script>
+  <button onclick="komentar()">Kirim</button>
+</body>
+</html>
